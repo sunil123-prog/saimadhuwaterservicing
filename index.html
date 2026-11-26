@@ -1,456 +1,364 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-IN">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Sai Venkata Madhu Water Servicing Center</title>
-    <!-- Bootstrap CSS -->
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="icon" href="./images/logo.webp">
-    
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
-    <style>
-        @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&family=Outfit:wght@100..900&family=Playwrite+AU+VIC+Guides&family=Playwrite+IE+Guides&family=Satisfy&family=Yellowtail&display=swap');
-        /* Custom styling */
-        .navbar {
-            background-color: lightseagreen; 
-    
-        }
-        .navbar-brand, .nav-link {
-            color: #fff !important; 
-            font-size: 25px;
-            font-weight: 300;
-        }
-        .nav-link:hover {
-            color: #ffc107 !important;
-        }
-       
-        .navbar-brand{
-            font-family: "Yellowtail", cursive;
-            font-weight: 400;
-            font-style: normal;
-        }
-        /* Caurosel Image Styling */
-
-        .carousel-item img {
-            width: 100%;
-            height: 600px;
-            object-fit: cover;
-            opacity: 0.9;
-        }
-        h5,p{
-            font-family: "Outfit", sans-serif;
-            color: darkcyan;
-            font-size: 20px;
-
-        }
-        ul li{
-            list-style: none;
-        }
-
-        /* Popup Styling */
-.popup {
-    display: none;
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    background: white;
-    padding: 20px;
-    border-radius: 10px;
-    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
-    z-index: 1000;
-    text-align: center;
-}
-
-/* Close Button */
-.close-btn {
-    position: absolute;
-    top: 10px;
-    right: 10px;
-    border: none;
-    font-size: 20px;
-    cursor: pointer;
-}
-
-/* Stars */
-.stars span {
-    font-size: 25px;
-    cursor: pointer;
-    color: gray;
-}
-
-.stars span:hover,
-.stars span.active {
-    color: gold;
-}
-
-/* Background Overlay */
-.overlay {
-    display: none;
-    position: fixed;
-    top: 0;
-    left: 0;
-    width: 100%;
-    height: 100%;
-    background: rgba(0, 0, 0, 0.5);
-    z-index: 999;
-}
-
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#070d14">
+  <title>Car &amp; Bike Wash in Giddalur | Sai Venkata Madhu Water Servicing Center</title>
+  <meta name="description" content="Professional car, bike, truck, auto rickshaw and tractor washing in Giddalur. Enquire about high-pressure washing, foam treatment and interior cleaning.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_IN">
+  <meta property="og:site_name" content="Sai Venkata Madhu Water Servicing Center">
+  <meta property="og:title" content="Sai Venkata Madhu Water Servicing Center | Vehicle Wash in Giddalur">
+  <meta property="og:description" content="High-pressure rinsing, foam treatment and interior cleaning for vehicles in Giddalur.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Sai Venkata Madhu Water Servicing Center">
+  <meta name="twitter:description" content="Professional vehicle washing and detailing in Giddalur, Andhra Pradesh.">
+  <link vite-ignore rel="icon" href="./images/optimized/logo.webp-96.webp" type="image/webp">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"AutoWash","name":"Sai Venkata Madhu Water Servicing Center","telephone":"+917095854216","email":"saivenkatamadhuwaterservicing@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Giddalur","addressRegion":"Andhra Pradesh","postalCode":"523357","addressCountry":"IN"},"openingHours":"Mo-Su 06:00-19:00","hasMap":"https://maps.app.goo.gl/oSJbvDfJCtVfBLnG8"}
+  </script>
 </head>
 <body>
-
-<!-- Bootstrap Navbar -->
-<nav class="navbar navbar-expand-lg navbar-dark">
-    <div class="container">
-        <img src="./images/logo.webp" alt="" width="50" height="50" style="border-radius: 50%;">&nbsp;&nbsp;
-        <a class="navbar-brand" href="#">Sai Venkata Madhu <br>Water Servicing Center</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item">
-                    <a class="nav-link active" href="#">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#about">About</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#services">Services</a>
-                </li>
-                <li class="nav-item">
-                    <a class="nav-link" href="#contact">Contact</a>
-                </li>
-            </ul>
-        </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div id="scroll-progress" aria-hidden="true"></div>
+  <header class="site-header">
+    <div class="nav-shell">
+      <a class="brand" href="#home"><img vite-ignore src="./images/optimized/logo.webp-96.webp" alt="" width="42" height="42"><span>Sai Venkata Madhu<small>Water Servicing Center</small></span></a>
+      <nav id="site-nav" aria-label="Main navigation">
+        <a href="#home" aria-current="location">Home</a>
+        <a href="#about">About Us</a>
+        <a href="#services">Services</a>
+        <a href="#process">Wash Process</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#contact">Contact</a>
+        <span class="nav-indicator" aria-hidden="true"></span>
+      </nav>
+      <a class="btn btn-primary nav-book" href="tel:+917095854216" data-book>Book a Wash</a>
+      <button class="icon-button menu-toggle" id="menu-toggle" type="button" aria-controls="site-nav" aria-expanded="false" aria-label="Open navigation"><i data-icon="menu" aria-hidden="true"></i></button>
     </div>
-</nav>
-<!-- Bootstrap Carousel -->
-<div id="myCarousel" class="carousel slide" data-bs-ride="carousel">
-    <!-- Indicators -->
-    <div class="carousel-indicators">
-        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="0" class="active"></button>
-        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="1"></button>
-        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="2"></button>
-        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="3"></button>
-        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="4"></button>
-        <button type="button" data-bs-target="#myCarousel" data-bs-slide-to="5"></button>
-    </div>
-
-    <!-- Carousel Items with Different Slide Times -->
-<div class="carousel-inner">
-    <div class="carousel-item active" data-bs-interval="2000"> <!-- 2 seconds -->
-        <img src="./images/carwashimage.jpg" class="d-block w-100" alt="Car Wash Service">
-        <div class="carousel-caption d-none d-md-block">
-            <h5>Professional Car Wash</h5>
-            <p>Experience the best car wash with high-pressure cleaning and premium foam treatment.</p>
+  </header>
+  <main id="main">
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div id="hero-visual" class="hero-visual" data-vehicle="car">
+        <picture><source vite-ignore id="hero-webp" type="image/webp" srcset="./images/optimized/service1.jpg-640.webp 640w, ./images/optimized/service1.jpg-1280.webp 1280w" sizes="100vw"><img class="hero-image" src="./images/service1.jpg" alt="" width="1920" height="1280" fetchpriority="high" decoding="async"></picture>
+        <div class="hero-grading" aria-hidden="true"></div>
+      </div>
+      <div class="hero-layout wrap">
+        <div class="hero-copy">
+          <p class="eyebrow hero-eyebrow"><span></span> Professional Vehicle Care</p>
+          <h1 id="hero-title">Beyond Clean.<br><em>Beyond Shine.</em></h1>
+          <p class="hero-description">Professional car, bike and commercial vehicle washing services that bring back your vehicle’s shine.</p>
+          <div class="hero-actions flex flex-wrap items-center gap-3">
+            <a class="btn btn-primary" href="tel:+917095854216" data-book>Book Your Wash</a>
+            <a class="btn btn-glass" href="#services">Explore Services</a>
+          </div>
         </div>
-    </div>
-
-    <div class="carousel-item" data-bs-interval="4000"> <!-- 4 seconds -->
-        <img src="./images/bikewash.jpg" class="d-block w-100" alt="Bike Wash">
-        <div class="carousel-caption d-none d-md-block">
-            <h5>Bike Wash & Detailing</h5>
-            <p>Keep your bike shining with our deep-clean bike washing and detailing service.</p>
-        </div>
-    </div>
-
-    <div class="carousel-item" data-bs-interval="3000"> <!-- 3 seconds -->
-        <img src="./images/foam-washing.jpg" class="d-block w-100" alt="Foam Washing">
-        <div class="carousel-caption d-none d-md-block">
-            <h5>Advanced Foam Washing</h5>
-            <p>Thorough foam wash to remove dirt and grime without damaging your vehicle’s paint.</p>
-        </div>
-    </div>
-
-    <div class="carousel-item" data-bs-interval="4000"> <!-- 4 seconds -->
-        <img src="./images/foamwashbike.jpg" class="d-block w-100" alt="Foam Bike Wash">
-        <div class="carousel-caption d-none d-md-block">
-            <h5>Foam Wash for Bikes</h5>
-            <p>Protect your bike’s finish with our gentle yet effective foam wash process.</p>
-        </div>
-    </div>
-
-    <div class="carousel-item" data-bs-interval="3000"> <!-- 3 seconds -->
-        <img src="./images/matwash.jpg" class="d-block w-100" alt="Car Mat Washing">
-        <div class="carousel-caption d-none d-md-block">
-            <h5>Car Mat Cleaning</h5>
-            <p>Thorough washing and sanitization of car mats for a fresh and clean interior.</p>
-        </div>
-    </div>
-
-    <div class="carousel-item" data-bs-interval="3000"> <!-- 3 seconds -->
-        <img src="./images/vacum.jpg" class="d-block w-100" alt="Car Vacuum Cleaning">
-        <div class="carousel-caption d-none d-md-block">
-            <h5>Interior Vacuum Cleaning</h5>
-            <p>Get rid of dust and debris with deep vacuum cleaning for a spotless car interior.</p>
-        </div>
-    </div>
-
-    <!-- Previous/Next Controls -->
-<button class="carousel-control-prev" type="button" data-bs-target="#myCarousel" data-bs-slide="prev">
-    <span class="carousel-control-prev-icon" style="background-color: darkcyan;border-radius: 50px;padding: 20px;"></span>
-</button>
-<button class="carousel-control-next" type="button" data-bs-target="#myCarousel" data-bs-slide="next">
-    <span class="carousel-control-next-icon" style="background-color: darkcyan;border-radius: 50px;padding: 20px;"></span>
-</button>
-</div>
-</div>
-
-
-
-
-
-
-<!-- About Us Section -->
- <div id="about"></div>
-<div class="container my-5">
-    <div class="row align-items-center">
-        <div class="col-md-6">
-            <img src="./images/vehicalwash.jpg" class="img-fluid rounded shadow" alt="Vehicle Wash">
-        </div>
-        <div class="col-md-6">
-            <h2 class="text-primary fw-bold">About Us</h2>
-            <p class="text-muted">Welcome to <strong>Sai Venkata Madhu Water Servicing</strong>, your trusted destination for **professional vehicle cleaning and water servicing**. We specialize in eco-friendly, **high-quality washing solutions** for all types of vehicles, ensuring they look brand new.</p>
-
-            <h4 class="mt-3">Why Choose Us?</h4>
-            <ul class="list-unstyled">
-                <li>✅ <strong>Advanced Cleaning:</strong> High-pressure washing, premium foam, and deep cleaning.</li>
-                <li>✅ <strong>Eco-Friendly Methods:</strong> Water-efficient techniques to minimize waste.</li>
-                <li>✅ <strong>Comprehensive Cleaning:</strong> Exterior wash, interior vacuuming, and detailing.</li>
-            </ul>
-        </div>
-    </div>
-</div>
-
-<!-- Services Section -->
-<div id="services"></div>
-<div class="container my-5">
-    <h2 class="text-center text-primary fw-bold">Our Services</h2>
-    <div class="row text-center mt-4">
-        <div class="col-md-4">
-            <img src="./images/service1.jpg" class="img-fluid rounded shadow" alt="Car Wash">
-            <h5 class="mt-2">🚗 Car Wash & Detailing</h5>
-            <p>Exterior & interior cleaning, Washing, and polishing for a spotless car.</p>
-        </div>
-        <div class="col-md-4">
-            <img src="./images/service2.webp" class="img-fluid rounded shadow" alt="Bike Wash">
-            <h5 class="mt-2">🏍️ Bike Wash & Protection</h5>
-            <p>Foam wash, chain lubrication, and detailing for motorcycles.</p>
-        </div>
-        <div class="col-md-4">
-            <img src="./images/service3.jpg" class="img-fluid rounded shadow" alt="Truck Wash">
-            <h5 class="mt-2">🚛 Truck & Commercial Vehicle Wash</h5>
-            <p>Heavy-duty cleaning for trucks, buses, and JCB vehicles.</p>
-        </div>
-    </div>
-
-    <div class="row text-center mt-4">
-        <div class="col-md-4">
-            <img src="./images/service4.jpg" class="img-fluid rounded shadow" alt="Auto Wash">
-            <h5 class="mt-2">🛺 Auto Rickshaw Cleaning</h5>
-            <p>Quick and effective cleaning for autos and three-wheelers.</p>
-        </div>
-        <div class="col-md-4">
-            <img src="./images/sevice5.jpg" class="img-fluid rounded shadow" alt="Tractor Wash">
-            <h5 class="mt-2">🚜 Tractor & Agricultural Vehicle Wash</h5>
-            <p>Deep cleaning for tractors and farm vehicles.</p>
-        </div>
-        <div class="col-md-4">
-            <img src="./images/ser6.jpg" class="img-fluid rounded shadow" alt="Interior Cleaning">
-            <h5 class="mt-2">🧼 Interior Vacuum Cleaning</h5>
-            <p>Thorough vacuuming and sanitization for a clean interior.</p>
-        </div>
-    </div>
-</div>
-
-
-<!-- Rating Popup -->
-<div class="popup" id="ratingPopup">
-    <button class="close-btn btn btn-danger" onclick="closePopup()">&times;</button>
-
-    <h2 style="margin-top: 30px;">Rate Our Website</h2>
-    <div class="stars" id="starRating">
-        <span data-value="1"><i class="fa-solid fa-star"></i></span>
-        <span data-value="2"><i class="fa-solid fa-star"></i></span>
-        <span data-value="3"><i class="fa-solid fa-star"></i></span>
-        <span data-value="4"><i class="fa-solid fa-star"></i></span>
-        <span data-value="5"><i class="fa-solid fa-star"></i></span>
-    </div>
-    <p id="ratingText">Click to rate</p>
-    <button class="review-btn btn btn-success" id="submitRating">Submit</button>
-</div>
-
-<!-- Open Popup Button -->
-<button onclick="openPopup()">Open Rating</button>
-
-
-
-
-<!-- What We Include Section -->
-<div class="container my-5">
-    <h2 class="text-center text-primary fw-bold">What We Include in Our Wash</h2>
-    <div class="row mt-4">
-        <div class="col-md-4">
-            <h5>🚗 Car Wash</h5>
-            <ul>
-                <li>✅ High-pressure exterior wash</li>
-                <li>✅ Foam cleaning & Washing</li>
-                <li>✅ Tire and rim cleaning</li>
-                <li>✅ Interior vacuuming</li>
-                <li>✅ Window & mirror cleaning</li>
-            </ul>
-        </div>
-        <div class="col-md-4">
-            <h5>🏍️ Bike Wash</h5>
-            <ul>
-                <li>✅ High-pressure foam wash</li>
-                <li>✅ Engine degreasing</li>
-                <li>✅ Seat & body cleaning</li>
-            </ul>
-        </div>
-        <div class="col-md-4">
-            <h5>🚛 Truck & Heavy Vehicle Wash</h5>
-            <ul>
-                <li>✅ High-pressure wash for large vehicles</li>
-                <li>✅ Underbody deep cleaning</li>
-                <li>✅ Tire & wheel cleaning</li>
-            </ul>
-        </div>
-    </div>
-
-    <div class="row mt-4">
-        <div class="col-md-6">
-            <h5>🛺 Auto Rickshaw Wash</h5>
-            <ul>
-                <li>✅ Exterior & interior cleaning</li>
-                <li>✅ Seat & floor mat cleaning</li>
-                <li>✅ Glass & mirror cleaning</li>
-            </ul>
-        </div>
-        <div class="col-md-6">
-            <h5>🚜 Tractor & Farm Vehicle Wash</h5>
-            <ul>
-                <li>✅ High-pressure wash for mud removal</li>
-                <li>✅ Underbody and engine bay cleaning</li>
-                <li>✅ Seat and dashboard dusting</li>
-            </ul>
-        </div>
-    </div>
-</div>
-
-<!-- Contact Section -->
-<div id="contact"></div>
-<div class="container text-center my-5">
-    <h2 class="text-primary fw-bold">Contact Us</h2>
-    <p>📞 <strong>Call Us:</strong> +91 7095854216 | 🌐 <strong>Website:</strong> saivenkatamadhuwaterservicing.com</p>
-    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3846.9461957746194!2d78.93424207488897!3d15.379399985204554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb4e7006d81f84b%3A0x7ab77150743bc6b0!2sSai%20Venkata%20Madhu%20Water%20Servicing%20Center!5e0!3m2!1sen!2sin!4v1742466946538!5m2!1sen!2sin" style="border:0;width: 100%;height: 450px;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
-</div>
-
-
-<!-- Footer Section -->
-<footer class="bg-dark text-light" style="padding: 80px;">
-    <div class="container">
-        <div class="row">
-            <!-- Logo & About -->
-            <div class="col-md-3">
-                <img src="./images/logo.webp" alt="Company Logo" class="img-fluid mb-2" style="width: 120px;border-radius: 50%;">
-                <p>Sai Venkata Madhu Water Servicing Center</p>
+        <div class="hero-bottom">
+          <div class="hero-controls">
+            <div class="vehicle-switch" role="group" aria-label="Hero vehicle">
+              <button type="button" aria-pressed="true" data-hero-vehicle="car" data-photo="./images/service1.jpg"><i data-icon="car-front" aria-hidden="true"></i> Car</button>
+              <button type="button" aria-pressed="false" data-hero-vehicle="bike" data-photo="./images/bikewash.jpg" data-photo-max="1024"><i data-icon="bike" aria-hidden="true"></i> Bike</button>
+              <button type="button" aria-pressed="false" data-hero-vehicle="truck" data-photo="./images/service3.jpg"><i data-icon="truck" aria-hidden="true"></i> <span>Commercial Vehicle</span></button>
             </div>
-
-            <!-- Working Hours -->
-            <div class="col-md-3">
-                <h5 class="text-warning">⏰ Working Hours</h5>
-                <p>Monday - Friday: 6:00 AM - 7:00 PM</p>
-                <p>Saturday - Sunday: 6:00 AM - 7:00 PM</p>
-            </div>
-
-            <!-- Services -->
-            <div class="col-md-3">
-                <h5 class="text-warning">🚗 Our Services</h5>
-                <ul class="list-unstyled">
-                    <li style="color: darkcyan;">✅ Car Wash & Detailing</li>
-                    <li style="color: darkcyan;">✅ Bike Wash & Protection</li>
-                    <li style="color: darkcyan;">✅ Truck & Heavy Vehicle Cleaning</li>
-                    <li style="color: darkcyan;">✅ Auto & Tractor Wash</li>
-                    <li style="color: darkcyan;">✅ Interior Vacuum Cleaning</li>
-                </ul>
-            </div>
-
-            <!-- Contact Information -->
-            <div class="col-md-3">
-                <h5 class="text-warning">📞 Contact Us</h5>
-                <p><strong>Business Address:</strong> Giddalur, AndhraPradesh-523357.</p>
-                <p><strong>Phone:</strong> +91 7095854216.</p>
-                <p><strong>Email:</strong> <span style="font-size: 16px;">saivenkatamadhuwaterservicing@gmail.com</span></p>
-                <h6 class="mt-3">Follow Us:</h6>
-                <a href="https://www.facebook.com/" target="_blank" class="text-light me-2"><i class="fa-brands fa-facebook"></i></a>
-                <a href="https://accounts.google.com/v3/signin/identifier?ifkv=AXH0vVv3kUjQfsC0clfvtz9MWgHbt7KELMMj9cfLQ2Yl-86dV8QjzSX3AjNTVQuN3BUmoE_HOnox6A&flowName=GlifWebSignIn&flowEntry=ServiceLogin&dsh=S1260565963%3A1742469169635755" target="_blank" class="text-light me-2"><i class="fa-brands fa-google"></i></a>
-                <a href="https://www.instagram.com/" target="_blank" class="text-light"><i class="fa-brands fa-instagram"></i></a>
-            </div>
+            <button type="button" id="model-toggle" class="model-toggle" aria-pressed="false" hidden><i data-icon="box" aria-hidden="true"></i> <span>View in 3D</span></button>
+            <span id="model-status" class="sr-only" role="status"></span>
+          </div>
+          <a class="hero-location" href="#contact"><i data-icon="map-pin" aria-hidden="true"></i> Giddalur, Andhra Pradesh</a>
         </div>
-        <!-- Copyright Notice -->
-        <div class="text-center mt-4">
-            <p class="mb-0">© <script>document.write(new Date().getFullYear());</script> Sai Venkata Madhu Water Servicing Center. All Rights Reserved.</p>
+      </div>
+    </section>
+
+    <section id="services" class="section wrap" aria-labelledby="service-title">
+      <div class="section-head section-head-split" data-reveal>
+        <div><p class="eyebrow">Our Services</p><h2 id="service-title">A deeper clean.<br><em>A better finish.</em></h2></div>
+        <p>From everyday road dust to the mud that comes back from the field. Choose the care your vehicle needs.</p>
+      </div>
+      <div class="service-grid">
+          <article class="service-card service-car" data-reveal>
+            <picture><source vite-ignore type="image/webp" srcset="./images/optimized/service1.jpg-640.webp 640w, ./images/optimized/service1.jpg-1280.webp 1280w" sizes="(max-width: 624px) 100vw, (max-width: 1104px) 50vw, 60vw"><img class="service-image" src="./images/service1.jpg" alt="Detailer wiping a car bonnet" loading="lazy" decoding="async" ></picture>
+            <div class="service-content">
+              <span class="tile-icon"><i data-icon="car-front" aria-hidden="true"></i></span>
+              <h3>Car Wash &amp; Detailing</h3><p>A thorough exterior wash and the finishing details that make the difference.</p>
+              <ul class="feature-list"><li>High-pressure rinse and foam wash</li><li>Tire and rim cleaning</li><li>Mat cleaning and interior vacuuming</li></ul>
+              <a class="btn btn-outline" href="tel:+917095854216" data-book data-vehicle="car" data-service="car">Enquire Now</a>
+            </div>
+          </article>
+          <article class="service-card service-bike" data-reveal>
+            <picture><source vite-ignore type="image/webp" srcset="./images/optimized/service2.webp-640.webp 640w, ./images/optimized/service2.webp-1000.webp 1000w" sizes="(max-width: 624px) 100vw, (max-width: 1104px) 50vw, 60vw"><img class="service-image" src="./images/service2.webp" alt="Motorcycle being cleaned" loading="lazy" decoding="async" ></picture>
+            <div class="service-content">
+              <span class="tile-icon"><i data-icon="bike" aria-hidden="true"></i></span>
+              <h3>Bike Wash &amp; Protection</h3><p>Get road grime off your bike, including the places that are easy to miss.</p>
+              <ul class="feature-list"><li>High-pressure foam wash</li><li>Engine degreasing</li><li>Seat and body cleaning</li></ul>
+              <a class="btn btn-outline" href="tel:+917095854216" data-book data-vehicle="bike" data-service="bike">Enquire Now</a>
+            </div>
+          </article>
+          <article class="service-card service-truck" data-reveal>
+            <picture><source vite-ignore type="image/webp" srcset="./images/optimized/service3.jpg-640.webp 640w, ./images/optimized/service3.jpg-1280.webp 1280w" sizes="(max-width: 624px) 100vw, (max-width: 1104px) 50vw, 60vw"><img class="service-image" src="./images/service3.jpg" alt="Truck receiving a wash" loading="lazy" decoding="async" ></picture>
+            <div class="service-content">
+              <span class="tile-icon"><i data-icon="truck" aria-hidden="true"></i></span>
+              <h3>Truck &amp; Commercial Vehicle Wash</h3><p>Heavy-duty washing for trucks, buses and other commercial vehicles.</p>
+              <ul class="feature-list"><li>High-pressure exterior wash</li><li>Underbody cleaning</li><li>Tire and wheel cleaning</li></ul>
+              <a class="btn btn-outline" href="tel:+917095854216" data-book data-vehicle="truck" data-service="truck">Enquire Now</a>
+            </div>
+          </article>
+          <article class="service-card service-auto" data-reveal>
+            <picture><source vite-ignore type="image/webp" srcset="./images/optimized/service4.jpg-640.webp 640w, ./images/optimized/service4.jpg-1280.webp 1280w" sizes="(max-width: 624px) 100vw, (max-width: 1104px) 50vw, 60vw"><img class="service-image" src="./images/service4.jpg" alt="Auto rickshaw during a wash" loading="lazy" decoding="async" ></picture>
+            <div class="service-content">
+              <span class="tile-icon"><i data-icon="car" aria-hidden="true"></i></span>
+              <h3>Auto Rickshaw Cleaning</h3><p>Clean up the exterior and refresh the cabin for the next ride.</p>
+              <ul class="feature-list"><li>Exterior and interior cleaning</li><li>Seats and floor mats</li><li>Glass and mirrors</li></ul>
+              <a class="btn btn-outline" href="tel:+917095854216" data-book data-vehicle="auto" data-service="auto">Enquire Now</a>
+            </div>
+          </article>
+          <article class="service-card service-tractor" data-reveal>
+            <picture><source vite-ignore type="image/webp" srcset="./images/optimized/sevice5.jpg-640.webp 640w, ./images/optimized/sevice5.jpg-1280.webp 1280w" sizes="(max-width: 624px) 100vw, (max-width: 1104px) 50vw, 60vw"><img class="service-image" src="./images/sevice5.jpg" alt="Tractor being washed" loading="lazy" decoding="async" ></picture>
+            <div class="service-content">
+              <span class="tile-icon"><i data-icon="tractor" aria-hidden="true"></i></span>
+              <h3>Tractor &amp; Agricultural Vehicle Wash</h3><p>Remove built-up mud and field dirt from tractors and farm vehicles.</p>
+              <ul class="feature-list"><li>Mud removal</li><li>Underbody and engine-bay cleaning</li><li>Seat and dashboard dusting</li></ul>
+              <a class="btn btn-outline" href="tel:+917095854216" data-book data-vehicle="tractor" data-service="tractor">Enquire Now</a>
+            </div>
+          </article>
+          <article class="service-card service-interior" data-reveal>
+            <picture><source vite-ignore type="image/webp" srcset="./images/optimized/ser6.jpg-640.webp 640w, ./images/optimized/ser6.jpg-1280.webp 1280w" sizes="(max-width: 624px) 100vw, (max-width: 1104px) 50vw, 60vw"><img class="service-image" src="./images/ser6.jpg" alt="Vacuum cleaning a vehicle interior" loading="lazy" decoding="async" ></picture>
+            <div class="service-content">
+              <span class="tile-icon"><i data-icon="wind" aria-hidden="true"></i></span>
+              <h3>Interior Vacuum Cleaning</h3><p>Lift dirt and dust from the parts of the cabin you use every day.</p>
+              <ul class="feature-list"><li>Seat and carpet vacuuming</li><li>Car mat cleaning</li><li>Interior sanitisation</li></ul>
+              <a class="btn btn-outline" href="tel:+917095854216" data-book data-vehicle="car" data-service="interior">Enquire Now</a>
+            </div>
+          </article>
+      </div>
+    </section>
+
+    <section id="vehicle-care" class="section section-tinted" aria-labelledby="vehicle-title">
+      <div class="wrap">
+        <div class="section-head" data-reveal><p class="eyebrow">Vehicle Services</p><h2 id="vehicle-title">Care for Every Vehicle</h2><p>Choose your vehicle to see what the wash includes.</p></div>
+        <div id="vehicle-tabs" class="vehicle-tabs" role="tablist" aria-label="Vehicle categories">
+          <button id="tab-car" type="button" role="tab" aria-controls="panel-car" aria-selected="true" tabindex="0"><i data-icon="car-front" aria-hidden="true"></i> Cars</button>
+          <button id="tab-bike" type="button" role="tab" aria-controls="panel-bike" aria-selected="false" tabindex="-1"><i data-icon="bike" aria-hidden="true"></i> Bikes</button>
+          <button id="tab-truck" type="button" role="tab" aria-controls="panel-truck" aria-selected="false" tabindex="-1"><i data-icon="truck" aria-hidden="true"></i> Trucks</button>
+          <button id="tab-auto" type="button" role="tab" aria-controls="panel-auto" aria-selected="false" tabindex="-1"><i data-icon="car" aria-hidden="true"></i> Autos</button>
+          <button id="tab-tractor" type="button" role="tab" aria-controls="panel-tractor" aria-selected="false" tabindex="-1"><i data-icon="tractor" aria-hidden="true"></i> Tractors</button>
         </div>
+
+          <div class="vehicle-panel" id="panel-car" role="tabpanel" aria-labelledby="tab-car" tabindex="0">
+            <picture><source vite-ignore type="image/webp" srcset="./images/optimized/service1.jpg-640.webp 640w, ./images/optimized/service1.jpg-1280.webp 1280w" sizes="(max-width: 832px) 100vw, 55vw"><img class="vehicle-image" src="./images/service1.jpg" alt="Detailer wiping a car bonnet" loading="lazy" decoding="async" ></picture>
+            <div class="vehicle-copy"><span class="tile-icon"><i data-icon="car-front" aria-hidden="true"></i></span><h3>Car Wash &amp; Detailing</h3><p>A thorough exterior wash and the finishing details that make the difference.</p>
+              <ul class="vehicle-inclusions"><li><i data-icon="check" aria-hidden="true"></i> High-pressure rinse and foam wash</li><li><i data-icon="check" aria-hidden="true"></i> Tire and rim cleaning</li><li><i data-icon="check" aria-hidden="true"></i> Mat cleaning and interior vacuuming</li><li><i data-icon="check" aria-hidden="true"></i> Windows, mirrors and exterior finish</li></ul>
+              <a class="btn btn-primary" href="tel:+917095854216" data-book data-vehicle="car" data-service="car">Enquire Now</a>
+            </div>
+          </div>
+          <div class="vehicle-panel" id="panel-bike" role="tabpanel" aria-labelledby="tab-bike" tabindex="0" hidden>
+            <picture><source vite-ignore type="image/webp" srcset="./images/optimized/service2.webp-640.webp 640w, ./images/optimized/service2.webp-1000.webp 1000w" sizes="(max-width: 832px) 100vw, 55vw"><img class="vehicle-image" src="./images/service2.webp" alt="Motorcycle being cleaned" loading="lazy" decoding="async" ></picture>
+            <div class="vehicle-copy"><span class="tile-icon"><i data-icon="bike" aria-hidden="true"></i></span><h3>Bike Wash &amp; Protection</h3><p>Get road grime off your bike, including the places that are easy to miss.</p>
+              <ul class="vehicle-inclusions"><li><i data-icon="check" aria-hidden="true"></i> High-pressure foam wash</li><li><i data-icon="check" aria-hidden="true"></i> Engine degreasing</li><li><i data-icon="check" aria-hidden="true"></i> Seat and body cleaning</li><li><i data-icon="check" aria-hidden="true"></i> Chain lubrication</li></ul>
+              <a class="btn btn-primary" href="tel:+917095854216" data-book data-vehicle="bike" data-service="bike">Enquire Now</a>
+            </div>
+          </div>
+          <div class="vehicle-panel" id="panel-truck" role="tabpanel" aria-labelledby="tab-truck" tabindex="0" hidden>
+            <picture><source vite-ignore type="image/webp" srcset="./images/optimized/service3.jpg-640.webp 640w, ./images/optimized/service3.jpg-1280.webp 1280w" sizes="(max-width: 832px) 100vw, 55vw"><img class="vehicle-image" src="./images/service3.jpg" alt="Truck receiving a wash" loading="lazy" decoding="async" ></picture>
+            <div class="vehicle-copy"><span class="tile-icon"><i data-icon="truck" aria-hidden="true"></i></span><h3>Truck &amp; Commercial Vehicle Wash</h3><p>Heavy-duty washing for trucks, buses and other commercial vehicles.</p>
+              <ul class="vehicle-inclusions"><li><i data-icon="check" aria-hidden="true"></i> High-pressure exterior wash</li><li><i data-icon="check" aria-hidden="true"></i> Underbody cleaning</li><li><i data-icon="check" aria-hidden="true"></i> Tire and wheel cleaning</li></ul>
+              <a class="btn btn-primary" href="tel:+917095854216" data-book data-vehicle="truck" data-service="truck">Enquire Now</a>
+            </div>
+          </div>
+          <div class="vehicle-panel" id="panel-auto" role="tabpanel" aria-labelledby="tab-auto" tabindex="0" hidden>
+            <picture><source vite-ignore type="image/webp" srcset="./images/optimized/service4.jpg-640.webp 640w, ./images/optimized/service4.jpg-1280.webp 1280w" sizes="(max-width: 832px) 100vw, 55vw"><img class="vehicle-image" src="./images/service4.jpg" alt="Auto rickshaw during a wash" loading="lazy" decoding="async" ></picture>
+            <div class="vehicle-copy"><span class="tile-icon"><i data-icon="car" aria-hidden="true"></i></span><h3>Auto Rickshaw Cleaning</h3><p>Clean up the exterior and refresh the cabin for the next ride.</p>
+              <ul class="vehicle-inclusions"><li><i data-icon="check" aria-hidden="true"></i> Exterior and interior cleaning</li><li><i data-icon="check" aria-hidden="true"></i> Seats and floor mats</li><li><i data-icon="check" aria-hidden="true"></i> Glass and mirrors</li></ul>
+              <a class="btn btn-primary" href="tel:+917095854216" data-book data-vehicle="auto" data-service="auto">Enquire Now</a>
+            </div>
+          </div>
+          <div class="vehicle-panel" id="panel-tractor" role="tabpanel" aria-labelledby="tab-tractor" tabindex="0" hidden>
+            <picture><source vite-ignore type="image/webp" srcset="./images/optimized/sevice5.jpg-640.webp 640w, ./images/optimized/sevice5.jpg-1280.webp 1280w" sizes="(max-width: 832px) 100vw, 55vw"><img class="vehicle-image" src="./images/sevice5.jpg" alt="Tractor being washed" loading="lazy" decoding="async" ></picture>
+            <div class="vehicle-copy"><span class="tile-icon"><i data-icon="tractor" aria-hidden="true"></i></span><h3>Tractor &amp; Agricultural Vehicle Wash</h3><p>Remove built-up mud and field dirt from tractors and farm vehicles.</p>
+              <ul class="vehicle-inclusions"><li><i data-icon="check" aria-hidden="true"></i> Mud removal</li><li><i data-icon="check" aria-hidden="true"></i> Underbody and engine-bay cleaning</li><li><i data-icon="check" aria-hidden="true"></i> Seat and dashboard dusting</li></ul>
+              <a class="btn btn-primary" href="tel:+917095854216" data-book data-vehicle="tractor" data-service="tractor">Enquire Now</a>
+            </div>
+          </div>
+      </div>
+    </section>
+
+    <section id="about" class="section wrap about-section" aria-labelledby="about-title">
+      <div class="about-photo" data-reveal>
+        <picture><source vite-ignore type="image/webp" srcset="./images/optimized/vehicalwash.jpg-612.webp 612w" sizes="(max-width: 832px) 100vw, 46vw"><img class="" src="./images/vehicalwash.jpg" alt="Washing a vehicle with a high-pressure water jet" loading="lazy" decoding="async" width="612" height="408"></picture>
+        <span class="about-photo-caption"><i data-icon="map-pin" aria-hidden="true"></i> Vehicle care in Giddalur</span>
+      </div>
+      <div class="about-copy" data-reveal>
+        <p class="eyebrow">About Us</p>
+        <h2 id="about-title">Local care.<br><em>Detail by detail.</em></h2>
+        <p>Sai Venkata Madhu Water Servicing Center washes and details cars, bikes and commercial vehicles in Giddalur. We match the cleaning to the vehicle, from a targeted pressure rinse to foam treatment and interior vacuuming.</p>
+        <ul class="about-list">
+          <li><i data-icon="droplets" aria-hidden="true"></i> <span><strong>Targeted water use</strong><small>Directed high-pressure washing for the areas that need it.</small></span></li>
+          <li><i data-icon="bubbles" aria-hidden="true"></i> <span><strong>Foam and detailed cleaning</strong><small>Care for the bodywork, wheels, mats and cabin.</small></span></li>
+          <li><i data-icon="handshake" aria-hidden="true"></i> <span><strong>Service that fits your vehicle</strong><small>Tell us what needs attention when you enquire.</small></span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="process" class="section process" aria-label="Wash process">
+      <div class="wrap">
+        <div class="section-head" data-reveal><p class="eyebrow">Wash Process</p><h2>From road dust<br>to <em>final shine.</em></h2><p>Explore five stages of a vehicle wash.</p></div>
+        <div class="wash-demo">
+          <div class="wash-visual" id="wash-visual" data-stage="0">
+            <picture><source vite-ignore type="image/webp" srcset="./images/optimized/service1.jpg-640.webp 640w, ./images/optimized/service1.jpg-1280.webp 1280w" sizes="(max-width: 624px) 100vw, 60vw"><img class="wash-image" src="./images/service1.jpg" alt="" loading="lazy" decoding="async" ></picture>
+            <div class="wash-treatment" aria-hidden="true"></div>
+            <p class="wash-label"><i data-icon="droplets" aria-hidden="true"></i> Illustrated wash</p>
+          </div>
+          <div class="wash-steps" role="group" aria-label="Wash animation stages">
+            <button class="wash-step" type="button" data-stage-choice="0" aria-pressed="true"><span class="step-num">01</span><span><strong>Dirty vehicle</strong><small>Road dust and mud collect on the bodywork, wheels and lower panels.</small></span></button>
+            <button class="wash-step" type="button" data-stage-choice="1" aria-pressed="false"><span class="step-num">02</span><span><strong>High-pressure wash</strong><small>A directed water spray loosens surface dirt and clears the wheel areas.</small></span></button>
+            <button class="wash-step" type="button" data-stage-choice="2" aria-pressed="false"><span class="step-num">03</span><span><strong>Foam treatment</strong><small>Foam coats the exterior, letting the cleaning solution reach around the panels.</small></span></button>
+            <button class="wash-step" type="button" data-stage-choice="3" aria-pressed="false"><span class="step-num">04</span><span><strong>Deep cleaning</strong><small>Focused cleaning lifts stubborn grime from the wheels, mats and other high-use areas.</small></span></button>
+            <button class="wash-step" type="button" data-stage-choice="4" aria-pressed="false"><span class="step-num">05</span><span><strong>Final shine</strong><small>A final rinse and drying leave the bodywork ready for the road.</small></span></button>
+          </div>
+        </div>
+        <ol class="timeline" data-reveal aria-label="Service timeline">
+          <li><span class="timeline-icon"><i data-icon="clipboard-check" aria-hidden="true"></i></span><span class="step-num">01</span><h3>Vehicle Preparation</h3><p>Check the vehicle and identify areas that need extra attention.</p></li>
+          <li><span class="timeline-icon"><i data-icon="droplets" aria-hidden="true"></i></span><span class="step-num">02</span><h3>High-Pressure Rinse</h3><p>Loosen mud and rinse surface dirt.</p></li>
+          <li><span class="timeline-icon"><i data-icon="bubbles" aria-hidden="true"></i></span><span class="step-num">03</span><h3>Foam Application</h3><p>Coat exterior surfaces with foam.</p></li>
+          <li><span class="timeline-icon"><i data-icon="brush-cleaning" aria-hidden="true"></i></span><span class="step-num">04</span><h3>Deep Cleaning</h3><p>Work on wheels, mats and other areas in the chosen service.</p></li>
+          <li><span class="timeline-icon"><i data-icon="shower-head" aria-hidden="true"></i></span><span class="step-num">05</span><h3>Final Rinse</h3><p>Rinse away foam and loosened grime.</p></li>
+          <li><span class="timeline-icon"><i data-icon="sparkles" aria-hidden="true"></i></span><span class="step-num">06</span><h3>Drying &amp; Finishing</h3><p>Dry the surfaces and check the finish.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section id="comparison" class="section wrap" aria-labelledby="comparison-title" hidden>
+      <div class="section-head"><p class="eyebrow">Before and After</p><h2 id="comparison-title">See the difference.</h2></div>
+      <div class="comparison">
+        <img data-after alt="Vehicle after the wash">
+        <img data-before alt="Same vehicle before the wash">
+        <div class="comparison-handle" aria-hidden="true"></div>
+        <div class="comparison-labels" aria-hidden="true"><span>Before</span><span>After</span></div>
+        <input type="range" min="0" max="100" value="50" aria-label="Compare the vehicle before and after the wash">
+      </div>
+    </section>
+
+    <section id="gallery" class="section wrap" aria-label="Gallery">
+      <div class="section-head" data-reveal><p class="eyebrow">Gallery</p><h2>Inside the <em>wash bay.</em></h2><p>Explore car, bike and heavy vehicle washing, foam treatments and interior care.</p></div>
+      <div class="filters" role="group" aria-label="Filter gallery">
+        <button type="button" data-filter="all" aria-pressed="true">All Photos</button><button type="button" data-filter="car" aria-pressed="false">Cars</button><button type="button" data-filter="bike" aria-pressed="false">Bikes</button><button type="button" data-filter="foam" aria-pressed="false">Foam</button><button type="button" data-filter="truck" aria-pressed="false">Trucks</button><button type="button" data-filter="tractor" aria-pressed="false">Tractors</button><button type="button" data-filter="interior" aria-pressed="false">Interiors</button>
+      </div>
+      <p id="gallery-status" class="sr-only" role="status"></p>
+      <div class="gallery-grid">
+        <a class="gallery-tile gallery-wide" data-gallery="car" href="./images/carwashimage.jpg" aria-label="View car hand wash image"><picture><source vite-ignore type="image/webp" srcset="./images/optimized/carwashimage.jpg-640.webp 640w, ./images/optimized/carwashimage.jpg-1280.webp 1280w" sizes="(max-width: 688px) 50vw, 33vw"><img class="" src="./images/carwashimage.jpg" alt="Hand washing a car with a sponge" loading="lazy" decoding="async" ></picture><span><strong>Car hand wash</strong><i data-icon="maximize-2" aria-hidden="true"></i></span></a>
+        <a class="gallery-tile" data-gallery="bike" href="./images/bikewash.jpg" aria-label="View bike wash image"><picture><source vite-ignore type="image/webp" srcset="./images/optimized/bikewash.jpg-640.webp 640w, ./images/optimized/bikewash.jpg-1024.webp 1024w" sizes="(max-width: 688px) 50vw, 33vw"><img class="" src="./images/bikewash.jpg" alt="Water spray on a motorcycle wheel" loading="lazy" decoding="async" ></picture><span><strong>Bike wash</strong><i data-icon="maximize-2" aria-hidden="true"></i></span></a>
+        <a class="gallery-tile" data-gallery="foam" href="./images/foam-washing.jpg" aria-label="View car foam treatment image"><picture><source vite-ignore type="image/webp" srcset="./images/optimized/foam-washing.jpg-640.webp 640w, ./images/optimized/foam-washing.jpg-1280.webp 1280w" sizes="(max-width: 688px) 50vw, 33vw"><img class="" src="./images/foam-washing.jpg" alt="Car covered with foam during a wash" loading="lazy" decoding="async" ></picture><span><strong>Car foam treatment</strong><i data-icon="maximize-2" aria-hidden="true"></i></span></a>
+        <a class="gallery-tile gallery-wide" data-gallery="truck" href="./images/service3.jpg" aria-label="View commercial vehicle wash image"><picture><source vite-ignore type="image/webp" srcset="./images/optimized/service3.jpg-640.webp 640w, ./images/optimized/service3.jpg-1280.webp 1280w" sizes="(max-width: 688px) 50vw, 33vw"><img class="" src="./images/service3.jpg" alt="Commercial truck during a wash" loading="lazy" decoding="async" ></picture><span><strong>Commercial vehicle wash</strong><i data-icon="maximize-2" aria-hidden="true"></i></span></a>
+        <a class="gallery-tile" data-gallery="foam" href="./images/foamwashbike.jpg" aria-label="View bike foam treatment image"><picture><source vite-ignore type="image/webp" srcset="./images/optimized/foamwashbike.jpg-640.webp 640w, ./images/optimized/foamwashbike.jpg-1280.webp 1280w" sizes="(max-width: 688px) 50vw, 33vw"><img class="" src="./images/foamwashbike.jpg" alt="Motorcycle covered in foam" loading="lazy" decoding="async" ></picture><span><strong>Bike foam treatment</strong><i data-icon="maximize-2" aria-hidden="true"></i></span></a>
+        <a class="gallery-tile" data-gallery="interior" href="./images/matwash.jpg" aria-label="View car mat cleaning image"><picture><source vite-ignore type="image/webp" srcset="./images/optimized/matwash.jpg-640.webp 640w, ./images/optimized/matwash.jpg-800.webp 800w" sizes="(max-width: 688px) 50vw, 33vw"><img class="" src="./images/matwash.jpg" alt="Rinsing hanging car floor mats with a pressure washer" loading="lazy" decoding="async" ></picture><span><strong>Car mat cleaning</strong><i data-icon="maximize-2" aria-hidden="true"></i></span></a>
+        <a class="gallery-tile" data-gallery="tractor" href="./images/sevice5.jpg" aria-label="View tractor wash image"><picture><source vite-ignore type="image/webp" srcset="./images/optimized/sevice5.jpg-640.webp 640w, ./images/optimized/sevice5.jpg-1280.webp 1280w" sizes="(max-width: 688px) 50vw, 33vw"><img class="" src="./images/sevice5.jpg" alt="Washing a tractor" loading="lazy" decoding="async" ></picture><span><strong>Tractor wash</strong><i data-icon="maximize-2" aria-hidden="true"></i></span></a>
+        <a class="gallery-tile" data-gallery="interior" href="./images/vacum.jpg" aria-label="View interior vacuuming image"><picture><source vite-ignore type="image/webp" srcset="./images/optimized/vacum.jpg-640.webp 640w, ./images/optimized/vacum.jpg-1024.webp 1024w" sizes="(max-width: 688px) 50vw, 33vw"><img class="" src="./images/vacum.jpg" alt="Vacuum nozzle cleaning a vehicle interior" loading="lazy" decoding="async" ></picture><span><strong>Interior vacuuming</strong><i data-icon="maximize-2" aria-hidden="true"></i></span></a>
+      </div>
+    </section>
+
+    <section id="reviews" class="reviews-section" aria-labelledby="reviews-title">
+      <div class="wrap review-panel" data-reveal>
+        <span class="review-icon"><i data-icon="star" aria-hidden="true"></i></span>
+        <div><p class="eyebrow">Google Reviews</p><h2 id="reviews-title">How was your wash?</h2><p>Share feedback about your visit or read what other customers have posted on Google.</p></div>
+        <div class="review-actions"><a class="btn btn-primary" href="https://maps.app.goo.gl/oSJbvDfJCtVfBLnG8" data-review>Rate Your Visit</a><a class="btn btn-outline" href="https://maps.app.goo.gl/oSJbvDfJCtVfBLnG8" target="_blank" rel="noopener noreferrer">Read Google Reviews</a></div>
+      </div>
+    </section>
+
+    <section id="contact" class="section wrap" aria-labelledby="contact-title">
+      <div class="section-head" data-reveal><p class="eyebrow">Contact &amp; Location</p><h2 id="contact-title">Visit us in <em>Giddalur.</em></h2></div>
+      <div class="contact-grid">
+        <div class="contact-card">
+          <h3>Sai Venkata Madhu Water Servicing Center</h3>
+          <dl class="contact-details">
+            <div><i data-icon="map-pin" aria-hidden="true"></i><dt>Address</dt><dd>Giddalur, Andhra Pradesh 523357</dd></div>
+            <div><i data-icon="clock-3" aria-hidden="true"></i><dt>Working hours</dt><dd>Monday to Sunday, 6:00 AM to 7:00 PM <span id="open-status" class="open-status" hidden></span></dd></div>
+            <div><i data-icon="phone" aria-hidden="true"></i><dt>Phone</dt><dd><a href="tel:+917095854216">+91 70958 54216</a></dd></div>
+            <div><i data-icon="mail" aria-hidden="true"></i><dt>Email</dt><dd><a href="mailto:saivenkatamadhuwaterservicing@gmail.com">saivenkatamadhuwaterservicing@gmail.com</a></dd></div>
+            <div><i data-icon="globe" aria-hidden="true"></i><dt>Website</dt><dd>saivenkatamadhuwaterservicing.com</dd></div>
+          </dl>
+          <div class="contact-actions flex flex-wrap gap-3">
+            <a class="btn btn-primary" href="tel:+917095854216"><i data-icon="phone" aria-hidden="true"></i> Call Now</a>
+            <a class="btn btn-outline" href="https://www.google.com/maps/dir/?api=1&amp;destination=Sai+Venkata+Madhu+Water+Servicing+Center%2C+Giddalur" target="_blank" rel="noopener noreferrer"><i data-icon="map-pin" aria-hidden="true"></i> Get Directions</a>
+            <a class="btn btn-outline" href="mailto:saivenkatamadhuwaterservicing@gmail.com"><i data-icon="mail" aria-hidden="true"></i> Email</a>
+            <a class="btn btn-outline" data-whatsapp hidden><i data-icon="message-circle" aria-hidden="true"></i> WhatsApp</a>
+          </div>
+        </div>
+        <iframe class="contact-map" title="Map of Sai Venkata Madhu Water Servicing Center" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3846.9461957746194!2d78.93424207488897!3d15.379399985204554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bb4e7006d81f84b%3A0x7ab77150743bc6b0!2sSai%20Venkata%20Madhu%20Water%20Servicing%20Center!5e0!3m2!1sen!2sin!4v1742466946538!5m2!1sen!2sin" loading="lazy" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div><a class="brand" href="#home"><img vite-ignore src="./images/optimized/logo.webp-96.webp" alt="" width="42" height="42"><span>Sai Venkata Madhu<small>Water Servicing Center</small></span></a><p>Professional washing and interior care for cars, bikes and heavy vehicles in Giddalur.</p></div>
+        <div><h2>Quick Links</h2><ul><li><a href="#about">About Us</a></li><li><a href="#services">Services</a></li><li><a href="#process">Wash Process</a></li><li><a href="#gallery">Gallery</a></li><li><a href="#reviews">Reviews</a></li><li><a href="#contact">Contact</a></li></ul></div>
+        <div><h2>Services</h2><ul><li><a href="#services">Car Wash &amp; Detailing</a></li><li><a href="#services">Bike Wash &amp; Protection</a></li><li><a href="#services">Truck &amp; Commercial Vehicle Wash</a></li><li><a href="#services">Auto Rickshaw Cleaning</a></li><li><a href="#services">Tractor &amp; Agricultural Vehicle Wash</a></li><li><a href="#services">Interior Vacuum Cleaning</a></li></ul></div>
+        <div><h2>Contact</h2><address>Giddalur, Andhra Pradesh 523357<br><a href="tel:+917095854216">+91 70958 54216</a><br><a href="mailto:saivenkatamadhuwaterservicing@gmail.com">Email the centre</a></address><p>Monday to Sunday<br>6:00 AM to 7:00 PM</p></div>
+      </div>
+      <div class="footer-bottom"><p>© <span id="copyright-year">2026</span> Sai Venkata Madhu Water Servicing Center</p><p><a href="./models/credits.txt" vite-ignore>3D model credits</a></p></div>
     </div>
-    
-</footer>
+  </footer>
+  <aside class="floating-actions" aria-label="Quick contact">
+    <a class="icon-button" href="tel:+917095854216" aria-label="Call the centre"><i data-icon="phone" aria-hidden="true"></i></a>
+    <a class="icon-button" data-whatsapp aria-label="Enquire on WhatsApp" hidden><i data-icon="message-circle" aria-hidden="true"></i></a>
+    <a class="icon-button" id="back-top" href="#home" aria-label="Scroll to top" hidden><i data-icon="arrow-up" aria-hidden="true"></i></a>
+  </aside>
+  <div class="mobile-actions">
+    <a href="tel:+917095854216"><i data-icon="phone" aria-hidden="true"></i> Call Now</a>
+    <a class="mobile-book" href="tel:+917095854216" data-book><i data-icon="droplets" aria-hidden="true"></i> Book a Wash</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=Sai+Venkata+Madhu+Water+Servicing+Center%2C+Giddalur" target="_blank" rel="noopener noreferrer"><i data-icon="map-pin" aria-hidden="true"></i> Directions</a>
+  </div>
 
+  <dialog id="booking-dialog" class="dialog booking-dialog" aria-labelledby="booking-title">
+    <div class="dialog-inner">
+      <button class="icon-button dialog-close" type="button" data-close aria-label="Close"><i data-icon="x" aria-hidden="true"></i></button>
+      <p class="eyebrow">Booking Request</p><h2 id="booking-title">Book a Wash</h2>
+      <p>Enter your preferred time, then contact us to check availability.</p>
+      <form id="booking-form" class="booking-form">
+        <label class="field">Customer name<input name="name" autocomplete="name" maxlength="100" required autofocus><small data-error="name" hidden></small></label>
+        <label class="field">Mobile number<input name="mobile" type="tel" inputmode="tel" autocomplete="tel" maxlength="18" placeholder="+91" required><small data-error="mobile" hidden></small></label>
+        <label class="field">Vehicle type<select name="vehicle" required><option value="">Choose a vehicle</option><option value="car">Car</option><option value="bike">Bike</option><option value="truck">Commercial vehicle</option><option value="auto">Auto rickshaw</option><option value="tractor">Tractor</option></select><small data-error="vehicle" hidden></small></label>
+        <label class="field">Required service<select name="service" required><option value="">Choose a service</option><option value="car">Car Wash &amp; Detailing</option><option value="bike">Bike Wash &amp; Protection</option><option value="truck">Truck &amp; Commercial Vehicle Wash</option><option value="auto">Auto Rickshaw Cleaning</option><option value="tractor">Tractor &amp; Agricultural Vehicle Wash</option><option value="interior">Interior Vacuum Cleaning</option></select><small data-error="service" hidden></small></label>
+        <label class="field">Preferred date<input name="date" type="date" required><small data-error="date" hidden></small></label>
+        <label class="field">Preferred time (IST)<input name="time" type="time" min="06:00" max="19:00" required><small data-error="time" hidden></small></label>
+        <label class="field full-field">Additional message <span class="optional">(optional)</span><textarea name="message" rows="2" maxlength="500"></textarea></label>
+        <div class="full-field booking-actions"><button type="submit" class="btn btn-primary" id="booking-submit">Prepare Request</button><a class="btn btn-outline" href="tel:+917095854216"><i data-icon="phone" aria-hidden="true"></i> Call Now</a></div>
+      </form>
+      <div id="booking-output" hidden>
+        <label class="field">Booking details <textarea id="booking-summary" rows="5" readonly></textarea></label>
+        <div class="booking-actions"><button id="copy-booking" class="btn btn-outline" type="button">Copy Details</button><a class="btn btn-primary" id="booking-whatsapp" hidden>Send WhatsApp Request</a></div>
+      </div>
+      <p id="booking-status" role="status"></p>
+    </div>
+  </dialog>
 
+  <dialog id="review-dialog" class="dialog review-dialog" aria-labelledby="review-dialog-title">
+    <div class="dialog-inner">
+      <button class="icon-button dialog-close" type="button" data-close aria-label="Close"><i data-icon="x" aria-hidden="true"></i></button>
+      <p class="eyebrow">Google Reviews</p><h2 id="review-dialog-title">Rate Your Visit</h2>
+      <p>Choose a rating and continue to Google to post your review.</p>
+      <fieldset class="rating">
+        <legend class="sr-only">Select a rating out of five stars</legend>
+        <label><input type="radio" name="rating" value="1" aria-label="1 star"><span><i data-icon="star" aria-hidden="true"></i></span></label><label><input type="radio" name="rating" value="2" aria-label="2 stars"><span><i data-icon="star" aria-hidden="true"></i></span></label><label><input type="radio" name="rating" value="3" aria-label="3 stars"><span><i data-icon="star" aria-hidden="true"></i></span></label><label><input type="radio" name="rating" value="4" aria-label="4 stars"><span><i data-icon="star" aria-hidden="true"></i></span></label><label><input type="radio" name="rating" value="5" aria-label="5 stars"><span><i data-icon="star" aria-hidden="true"></i></span></label>
+      </fieldset>
+      <p id="review-selection" role="status"></p>
+      <button id="review-continue" class="btn btn-primary" type="button" disabled>Continue to Google</button>
+    </div>
+  </dialog>
 
-<!-- Bootstrap JS -->
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <dialog id="gallery-dialog" class="gallery-dialog" aria-label="Gallery image">
+    <div class="lightbox-frame">
+      <button class="icon-button dialog-close" type="button" data-close aria-label="Close"><i data-icon="x" aria-hidden="true"></i></button>
+      <img alt="">
+      <div class="lightbox-controls">
+        <button type="button" class="icon-button" data-gallery-prev aria-label="Previous image"><i data-icon="chevron-left" aria-hidden="true"></i></button>
+        <p id="lightbox-caption" aria-live="polite"></p>
+        <button type="button" class="icon-button" data-gallery-next aria-label="Next image"><i data-icon="chevron-right" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </dialog>
 
-<script>
-
-    // Open Popup
-function openPopup() {
-    document.getElementById("ratingPopup").style.display = "block";
-    document.getElementById("overlay").style.display = "block";
-}
-
-// Close Popup
-function closePopup() {
-    document.getElementById("ratingPopup").style.display = "none";
-    document.getElementById("overlay").style.display = "none";
-}
-
-    document.addEventListener("DOMContentLoaded", function () {
-        setTimeout(() => {
-            document.getElementById("ratingPopup").style.display = "block";
-        }, 2000); // Show popup after 2 seconds
-
-        let selectedRating = 0;
-
-        
-        document.querySelectorAll("#starRating span").forEach(star => {
-            star.addEventListener("click", function () {
-                selectedRating = this.getAttribute("data-value");
-                document.getElementById("ratingText").innerText = `You rated: ${selectedRating} stars`;
-
-                // Highlight stars
-                document.querySelectorAll("#starRating span").forEach(s => s.classList.remove("active"));
-                for (let i = 0; i < selectedRating; i++) {
-                    document.querySelectorAll("#starRating span")[i].classList.add("active");
-                }
-            });
-        });
-
-        // Redirect user to Google Reviews with pre-filled rating
-        document.getElementById("submitRating").addEventListener("click", function () {
-            if (selectedRating > 0) {
-                alert("You will be redirected to Google Reviews to complete your review.");
-                window.open(`https://maps.app.goo.gl/oSJbvDfJCtVfBLnG8`, "_blank");
-            } else {
-                alert("Please select a rating before submitting.");
-            }
-        });
-    });
-
-</script>
-
+  <script type="module" src="/src/main.js"></script>
 </body>
 </html>

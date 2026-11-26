@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.qa-cache/
+qa-local.mjs
+.env*
+!.env.example
+*.local
+*.log
+.DS_Store

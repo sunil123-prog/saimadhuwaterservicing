@@ -1,0 +1,6 @@
+Car Concept © 2024 Darmstadt Graphics Group GmbH, model and textures by Eric Chadwick.
+Licensed under Creative Commons Attribution 4.0 International.
+https://creativecommons.org/licenses/by/4.0/
+Source: https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/CarConcept
+The model includes Khronos Group and 3D Commerce logos. Their trademark rights remain with their respective owners.
+This website applies a blue-grey paint tint and custom lighting at runtime.
